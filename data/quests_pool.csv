@@ -1,0 +1,21 @@
+id,name,description,category,xp_reward,type,target_count,prerequisite_id
+d001,Morning Mover,Complete any Health & Fitness activity today,Health & Fitness,15,daily,1,
+d002,Creative Spark,Do something creative today,Creative,15,daily,1,
+d003,Mind Food,Learn something new today,Learning,15,daily,1,
+d004,Adult Achievement,Handle one adulting task today,Adulting,10,daily,1,
+d005,Double Down,Log 2 activities in one day,Any,25,daily,2,
+d006,The Grind,Log any activity today,,10,daily,1,
+d007,Power Hour,Do a workout AND a learning activity today,,30,daily,2,
+w001,Fitness Week,Complete 5 Health & Fitness activities this week,Health & Fitness,75,weekly,5,
+w002,Creative Week,Complete 4 Creative activities this week,Creative,60,weekly,4,
+w003,Scholar Week,Complete 5 Learning activities this week,Learning,60,weekly,5,
+w004,Getting Things Done,Complete 4 Adulting tasks this week,Adulting,50,weekly,4,
+w005,All-Rounder,Log at least one activity in every category this week,,100,weekly,4,
+m001,First Steps,Log your first activity,,50,milestone,1,
+m002,Habit Forming,Log 10 activities in total,,100,milestone,10,m001
+m003,In the Groove,Log 25 activities in total,,200,milestone,25,m002
+m004,Century,Log 100 activities in total,,500,milestone,100,m003
+m005,Fitness Starter,Complete 5 Health & Fitness activities,Health & Fitness,75,milestone,5,
+m006,Fitness Devotee,Complete 20 Health & Fitness activities,Health & Fitness,200,milestone,20,m005
+m007,Creative Soul,Complete 10 Creative activities,Creative,150,milestone,10,
+m008,Lifelong Learner,Complete 15 Learning activities,Learning,175,milestone,15,
